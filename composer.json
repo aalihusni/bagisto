@@ -43,7 +43,7 @@
         "nesbot/carbon": "^3.0",
         "paypal/paypal-server-sdk": "^2.0",
         "pragmarx/google2fa": "^8.0",
-        "predis/predis": "^2.2",
+        "predis/predis": "^3.7.1",
         "prettus/l5-repository": "^4.0",
         "pusher/pusher-php-server": "^7.0",
         "razorpay/razorpay": "^2.9",
